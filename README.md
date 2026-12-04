@@ -1,3 +1,7 @@
+<!-- kg-portfolio-cover-v2 -->
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#quoting"><img src="assets/portfolio-cover-v2.svg" width="900" alt="Engenharia de custos — Cost engineering"></a></p>
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#quoting">Estudo de caso / Case study</a> · <a href="https://kgasil.github.io/portfolio/lab.html#pricing">Demo ilustrativa / Illustrative demo</a> · <a href="https://github.com/Kgasil">Perfil / Profile</a></p>
+
 # Sistema de Orçamentação Técnica & Precificação Automatizada
 
 <!-- kg-personal-portfolio-v1 -->
